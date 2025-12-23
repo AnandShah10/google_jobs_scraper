@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="card">
+        <div class="card-header">
+            <h4>Create Job Proposal</h4>
+        </div>
+        <div class="card-body">
+            <form method="post">
+                {% csrf_token %}
+                
+                <div class="mb-3">
+                    <label for="name" class="form-label">Post</label>
+                    <input type="text" class="form-control" id="jobpost" name="name" placeholder="Enter job title" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="jobtype" class="form-label">Type</label>
+                    <input type="text" class="form-control" id="jobtype" name="jobtype" placeholder="Enter job type" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="cname" class="form-label">Company name</label>
+                    <input type="text" class="form-control" id="cname" name="cname" placeholder="Enter company name" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="cemail" class="form-label">Company Email</label>
+                    <input type="text" class="form-control" id="cemail" name="cemail" placeholder="Enter company Email" required>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="description" class="form-label">Description</label>
+                    <input type="text" class="form-control" id="jobinfo" name="description" placeholder="Enter job details">
+                </div>
+
+                <div class="mb-3">
+                    <label for="tone" class="form-label">Tone</label>
+                    <input type="text" class="form-control" id="tone" name="tone" placeholder="Enter tone for proposal">
+                </div>
+
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+            
+
+        </div>
+    </div>
+</div>
+{% endblock %}

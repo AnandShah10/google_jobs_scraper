@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+{% block content %}
+<form method="post">
+    {% csrf_token %}
+    <div class="mb-3">
+        <label for="name" class="form-label">Job Name</label>
+        <input type="text" name="name" id="name" class="form-control">
+    </div>
+
+    <div class="mb-3">
+        <label for="jobtype" class="form-label">Job Type</label>
+        <input type="text" name="jobtype" id="jobtype" class="form-control">
+    </div>
+
+    <div class="mb-3">
+        <label for="company" class="form-label">Company </label>
+        <input type="text" name="company" id="company" class="form-control">
+    </div>
+
+    <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <textarea name="description" id="description" class="form-control" rows="3"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input type="text" name="location" id="location" class="form-control">
+    </div>
+    <div class="mb-3">
+        <label for="source" class="form-label">Source</label>
+        <input type="text" name="source" id="source" class="form-control">
+    </div>
+    <div class="mb-3">
+        <label for="post_date" class="form-label">Posted On</label>
+        <input type="date" name="post_date" id="post_date" class="form-control">
+    </div>
+    <div class="mb-3">
+        <label for="salary" class="form-label">Salary</label>
+        <input type="number" name="salary" id="salary" class="form-control">
+    </div>
+    <div class="mb-3">
+        <label for="employment_type" class="form-label">Employment type</label>
+        <select id="employment_type" name="employment_type" class="form-select">
+        <option value="full-time">Full-time</option>
+        <option value="part-time">Part-time</option>
+        <option value="freelance">Freelance</option>
+        <option value="contract">Contract</option>
+        <option value="internship">Internship</option>
+        <option value="other">Other</option>
+        </select>  
+    </div>
+    <label for="status" class="form-label">Status:</label>
+    <div class="form-check form-switch">
+    <input class="form-check-input" type="checkbox" id="status" name="status" value="active" checked>
+    <input type="hidden" name="status" value="inactive">
+
+    </div>
+
+    <button type="submit" class="btn btn-primary">Create JobCard</button>
+</form>
+
+{% endblock %}

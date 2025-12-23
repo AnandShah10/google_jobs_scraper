@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Dashbord</h2>
+<hr/>
+<div class="card text-center" style="width: 18rem;">
+  <div class="card-body">
+    <h5 class="card-title">Job Summary</h5>
+    <p class="card-text mb-2">Total Jobs: <strong>{{ total_jobs }}</strong></p>
+    <p class="card-text mb-2">Active Jobs: <strong>{{ active_jobs }}</strong></p>
+    <p class="card-text">Disabled Jobs: <strong>{{ disabled_jobs }}</strong></p>
+  </div>
+</div>
+{% endblock %}
